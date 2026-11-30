@@ -337,8 +337,14 @@ Projeto desenvolvido como parte de estudos e desenvolvimento acadêmico.
 
 **Equipe DITEC**
 
-* Henrique de Sousa Cunha
-* Caua Uema de Lucca
+Contribuições conforme o histórico do repositório e a divisão de papéis informada pelo grupo:
+
+| Integrante | Contribuição |
+| --- | --- |
+| Henrique de Sousa Cunha | Páginas de cliente e administrador, organização do projeto, integração do chatbot com Google Gemini e documentação |
+| Pedro Cainan Rodrigues de Paula | Backend em Spring Boot e MySQL, autenticação, agendamentos/OS, painel administrativo, relatórios, segurança e publicação no Render e no GitHub Pages |
+| Cauã De Lucca Uema | Testes: plano, execução e registro |
+| Jesús Alejandro Romero Rivero | Testes: plano, execução e registro |
 
 ---
 
