@@ -11,10 +11,9 @@ Frontend (HTML/CSS/JS)  →  API REST (Spring Boot)  →  MySQL
 Frontend (chatbot)      →  Spring Boot (proxy)      →  Hugging Face (Qwen2.5-72B)
 ```
 
-> Este projeto foi finalizado a partir do *Prompt Mestre de Finalização* do semestre 2026.3
-> (disciplina de Análise e Projeto de Sistemas II). O site, o design e o chatbot **já existiam**
-> e foram preservados; o que este README documenta é a parte que passou a existir agora:
-> banco de dados real, autenticação real, agendamento/OS reais e painel administrativo real.
+> **Autoria desta etapa:** Pedro Cainan (conta DITEC Dev) adicionou o banco de dados, a autenticação,
+> os agendamentos/OS e o painel administrativo, a partir do *Prompt Mestre de Finalização* do semestre 2026.3
+> (disciplina de Análise e Projeto de Sistemas II). O site, o design e o chatbot **já existiam** e foram preservados.
 
 ---
 
